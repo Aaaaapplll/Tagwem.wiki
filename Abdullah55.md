@@ -1,0 +1,2 @@
+Welcome to the Tagwem wiki!
+not None and longitude is not None: url = "https://api.aladhan.com/v1/timings" params = {"latitude": latitude, "longitude": longitude, "method": 4} elif city: url = "https://api.aladhan.com/v1/timingsByCity" params = {"city": city, "country": country, "method": 4
